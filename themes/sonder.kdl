@@ -1,0 +1,132 @@
+// Sonder — ported from the VSCode theme by hexkey-co
+// https://github.com/hexkey-co/sonder
+//
+// Source palette (themes/Sonder-color-theme.json):
+//   #131313 panel/status bg    #191919 editor bg     #252526 elevated surface
+//   #313131 selection          #2b2b2b border        #e3e3e3 foreground
+//   #9a9a9a comment/muted      #B794F6 brand accent  #DB9EFF types
+//   #99B1FF keywords           #F89F68 macros/escapes #82c76b strings
+//   #fe6f6f errors             #ffce3a warnings      #ff3a3a hard error
+//   #88c4dd cyan — derived from Sonder's #04648B find-match teal, lifted to
+//                 the same lightness/saturation register as its other accents
+//                 (Sonder defines no cyan of its own)
+themes {
+    sonder {
+        text_unselected {
+            base 227 227 227
+            background 19 19 19
+            emphasis_0 248 159 104
+            emphasis_1 136 196 221
+            emphasis_2 130 199 107
+            emphasis_3 219 158 255
+        }
+        text_selected {
+            base 227 227 227
+            background 49 49 49
+            emphasis_0 248 159 104
+            emphasis_1 136 196 221
+            emphasis_2 130 199 107
+            emphasis_3 219 158 255
+        }
+        ribbon_unselected {
+            base 154 154 154
+            background 37 37 38
+            emphasis_0 254 111 111
+            emphasis_1 227 227 227
+            emphasis_2 183 148 246
+            emphasis_3 219 158 255
+        }
+        ribbon_selected {
+            base 43 43 43
+            background 183 148 246
+            emphasis_0 19 19 19
+            emphasis_1 43 43 43
+            emphasis_2 37 37 38
+            emphasis_3 25 25 25
+        }
+        table_title {
+            base 183 148 246
+            background 19 19 19
+            emphasis_0 248 159 104
+            emphasis_1 136 196 221
+            emphasis_2 130 199 107
+            emphasis_3 219 158 255
+        }
+        table_cell_unselected {
+            base 227 227 227
+            background 19 19 19
+            emphasis_0 248 159 104
+            emphasis_1 136 196 221
+            emphasis_2 130 199 107
+            emphasis_3 219 158 255
+        }
+        table_cell_selected {
+            base 227 227 227
+            background 49 49 49
+            emphasis_0 248 159 104
+            emphasis_1 136 196 221
+            emphasis_2 130 199 107
+            emphasis_3 219 158 255
+        }
+        list_unselected {
+            base 227 227 227
+            background 19 19 19
+            emphasis_0 248 159 104
+            emphasis_1 136 196 221
+            emphasis_2 130 199 107
+            emphasis_3 219 158 255
+        }
+        list_selected {
+            base 227 227 227
+            background 49 49 49
+            emphasis_0 248 159 104
+            emphasis_1 136 196 221
+            emphasis_2 130 199 107
+            emphasis_3 219 158 255
+        }
+        frame_selected {
+            base 183 148 246
+            background 0
+            emphasis_0 248 159 104
+            emphasis_1 136 196 221
+            emphasis_2 219 158 255
+            emphasis_3 0
+        }
+        frame_highlight {
+            base 248 159 104
+            background 0
+            emphasis_0 219 158 255
+            emphasis_1 248 159 104
+            emphasis_2 248 159 104
+            emphasis_3 248 159 104
+        }
+        exit_code_success {
+            base 130 199 107
+            background 0
+            emphasis_0 136 196 221
+            emphasis_1 0
+            emphasis_2 219 158 255
+            emphasis_3 154 154 154
+        }
+        exit_code_error {
+            base 255 58 58
+            background 0
+            emphasis_0 255 206 58
+            emphasis_1 0
+            emphasis_2 0
+            emphasis_3 0
+        }
+        multiplayer_user_colors {
+            player_1 219 158 255
+            player_2 153 177 255
+            player_3 248 159 104
+            player_4 130 199 107
+            player_5 136 196 221
+            player_6 254 111 111
+            player_7 255 206 58
+            player_8 183 148 246
+            player_9 154 154 154
+            player_10 227 227 227
+        }
+    }
+}
