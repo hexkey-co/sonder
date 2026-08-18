@@ -7,24 +7,28 @@
 //   #9a9a9a comment/muted      #B794F6 brand accent  #DB9EFF types
 //   #99B1FF keywords           #F89F68 macros/escapes #82c76b strings
 //   #fe6f6f errors             #ffce3a warnings      #ff3a3a hard error
-//   #88c4dd cyan — derived from Sonder's #04648B find-match teal, lifted to
+//   #a5dcf2 cyan — derived from Sonder's #04648B find-match teal, lifted to
 //                 the same lightness/saturation register as its other accents
 //                 (Sonder defines no cyan of its own)
+//
+// Deviations from upstream Sonder: foreground raised #e3e3e3 -> pure white
+// for more contrast against the #131313/#191919 backgrounds, and the derived
+// cyan brightened #88c4dd -> #a5dcf2 to sit alongside it.
 themes {
     sonder {
         text_unselected {
-            base 227 227 227
+            base 255 255 255
             background 19 19 19
             emphasis_0 248 159 104
-            emphasis_1 136 196 221
+            emphasis_1 165 220 242
             emphasis_2 130 199 107
             emphasis_3 219 158 255
         }
         text_selected {
-            base 227 227 227
+            base 255 255 255
             background 49 49 49
             emphasis_0 248 159 104
-            emphasis_1 136 196 221
+            emphasis_1 165 220 242
             emphasis_2 130 199 107
             emphasis_3 219 158 255
         }
@@ -32,7 +36,7 @@ themes {
             base 154 154 154
             background 37 37 38
             emphasis_0 254 111 111
-            emphasis_1 227 227 227
+            emphasis_1 255 255 255
             emphasis_2 183 148 246
             emphasis_3 219 158 255
         }
@@ -48,39 +52,39 @@ themes {
             base 183 148 246
             background 19 19 19
             emphasis_0 248 159 104
-            emphasis_1 136 196 221
+            emphasis_1 165 220 242
             emphasis_2 130 199 107
             emphasis_3 219 158 255
         }
         table_cell_unselected {
-            base 227 227 227
+            base 255 255 255
             background 19 19 19
             emphasis_0 248 159 104
-            emphasis_1 136 196 221
+            emphasis_1 165 220 242
             emphasis_2 130 199 107
             emphasis_3 219 158 255
         }
         table_cell_selected {
-            base 227 227 227
+            base 255 255 255
             background 49 49 49
             emphasis_0 248 159 104
-            emphasis_1 136 196 221
+            emphasis_1 165 220 242
             emphasis_2 130 199 107
             emphasis_3 219 158 255
         }
         list_unselected {
-            base 227 227 227
+            base 255 255 255
             background 19 19 19
             emphasis_0 248 159 104
-            emphasis_1 136 196 221
+            emphasis_1 165 220 242
             emphasis_2 130 199 107
             emphasis_3 219 158 255
         }
         list_selected {
-            base 227 227 227
+            base 255 255 255
             background 49 49 49
             emphasis_0 248 159 104
-            emphasis_1 136 196 221
+            emphasis_1 165 220 242
             emphasis_2 130 199 107
             emphasis_3 219 158 255
         }
@@ -88,7 +92,7 @@ themes {
             base 183 148 246
             background 0
             emphasis_0 248 159 104
-            emphasis_1 136 196 221
+            emphasis_1 165 220 242
             emphasis_2 219 158 255
             emphasis_3 0
         }
@@ -103,7 +107,7 @@ themes {
         exit_code_success {
             base 130 199 107
             background 0
-            emphasis_0 136 196 221
+            emphasis_0 165 220 242
             emphasis_1 0
             emphasis_2 219 158 255
             emphasis_3 154 154 154
@@ -121,12 +125,12 @@ themes {
             player_2 153 177 255
             player_3 248 159 104
             player_4 130 199 107
-            player_5 136 196 221
+            player_5 165 220 242
             player_6 254 111 111
             player_7 255 206 58
             player_8 183 148 246
             player_9 154 154 154
-            player_10 227 227 227
+            player_10 255 255 255
         }
     }
 }

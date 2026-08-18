@@ -33,9 +33,13 @@ frames and plugin panes. Everything printed *inside* a pane is coloured by the
 terminal emulator, so pair this with
 [sonder-ghostty](https://github.com/jmg-duarte/sonder-ghostty) for a full match.
 
-Sonder defines no cyan of its own. The `#88c4dd` used here is derived from its
+Sonder defines no cyan of its own. The `#a5dcf2` used here is derived from its
 `#04648B` find-match teal, lifted to the same lightness and saturation register
 as its other accents so it doesn't read as a foreign colour.
+
+Two colours depart from upstream Sonder on purpose. The foreground is pure
+white rather than Sonder's `#e3e3e3`, which reads sharper against the dark
+`#131313` chrome, and the cyan is brightened to match it.
 
 Active ribbons — the focused tab and mode indicator — reuse Sonder's badge
 styling exactly: `#2b2b2b` on `#B794F6`.
