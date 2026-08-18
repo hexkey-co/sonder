@@ -1,0 +1,35 @@
+# Sonder — ported from the VSCode theme by hexkey-co
+# https://github.com/hexkey-co/sonder
+#
+# Sonder ships no terminal.ansi* colors, so the 16 slots are mapped from its
+# UI and syntax palette. Brights that Sonder defines itself are used verbatim
+# (10 = diff-inserted, 11 = git-modified, 13 = types); the rest are their
+# normal counterpart lifted +10% lightness at constant hue/saturation.
+#
+# background is Sonder's panel/status colour (#131313), not its editor
+# background (#191919), so the terminal sits flush with the zellij bars.
+# selection-background is #045677a0 composited over that same #131313.
+
+palette = 0=#2b2b2b
+palette = 1=#fe6f6f
+palette = 2=#82c76b
+palette = 3=#ffce3a
+palette = 4=#99b1ff
+palette = 5=#b794f6
+palette = 6=#88c4dd
+palette = 7=#e3e3e3
+palette = 8=#9a9a9a
+palette = 9=#fea2a2
+palette = 10=#82ff74
+palette = 11=#f9e79f
+palette = 12=#c2d0ff
+palette = 13=#db9eff
+palette = 14=#b0d8e8
+palette = 15=#ffffff
+
+background = #131313
+foreground = #e3e3e3
+cursor-color = #e3e3e3
+cursor-text = #131313
+selection-background = #0a3d52
+selection-foreground = #e3e3e3
