@@ -6,7 +6,7 @@
 
 A dark theme focused on the essentials.
 
-A [Zellij](https://zellij.dev) port from https://github.com/jmg-duarte/sonder.
+A [Zellij](https://zellij.dev) port of the [Sonder VSCode theme](../vscode).
 
 ## Installation
 
@@ -31,7 +31,7 @@ without restarting.
 A Zellij theme only covers Zellij's own chrome — the tab bar, status bar, pane
 frames and plugin panes. Everything printed *inside* a pane is coloured by the
 terminal emulator, so pair this with
-[sonder-ghostty](https://github.com/jmg-duarte/sonder-ghostty) for a full match.
+[Sonder for Ghostty](../ghostty) for a full match.
 
 Sonder defines no cyan of its own. The `#a5dcf2` used here is derived from its
 `#04648B` find-match teal, lifted to the same lightness and saturation register

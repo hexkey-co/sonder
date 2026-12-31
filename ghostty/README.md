@@ -6,7 +6,7 @@
 
 A dark theme focused on the essentials.
 
-A [Ghostty](https://ghostty.org) port from https://github.com/jmg-duarte/sonder.
+A [Ghostty](https://ghostty.org) port of the [Sonder VSCode theme](../vscode).
 
 ## Installation
 
@@ -40,7 +40,7 @@ printed in black stays visible.
 
 `background` is Sonder's panel colour (`#131313`) rather than its editor
 background (`#191919`), which lets the terminal sit flush against the bars of
-[sonder-zellij](https://github.com/jmg-duarte/sonder-zellij).
+[Sonder for Zellij](../zellij).
 
 `selection-background` is Sonder's `#045677a0` — translucent in VS Code —
 composited over that background, since terminal selections have no alpha.

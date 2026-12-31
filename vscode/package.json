@@ -7,7 +7,8 @@
   "icon": "static/logo/logo.png",
   "repository": {
     "type": "git",
-    "url": "https://github.com/hexkey-co/sonder"
+    "url": "https://github.com/hexkey-co/sonder",
+    "directory": "vscode"
   },
   "homepage": "https://github.com/hexkey-co/sonder",
   "bugs": {
