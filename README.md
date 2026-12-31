@@ -27,3 +27,8 @@ git push origin main zed-v0.1.5
 ```
 
 The first command bumps the manifest, commits and tags. Pushing the tag creates a GitHub release with the theme's files attached. Push at most three tags at a time, GitHub doesn't trigger workflows for more than that.
+
+The workflow then publishes the themes that have a registry:
+
+- **VSCode**: to the Marketplace, through a [Trusted Publishing](https://code.visualstudio.com/api/working-with-extensions/publishing-extension#publish-with-github-actions-and-trusted-publishing) policy for `release.yml` on the `jmg-duarte` publisher
+- **Zed**: as a PR to [zed-industries/extensions](https://github.com/zed-industries/extensions), using the `COMMITTER_TOKEN` secret, a personal access token with the `repo` and `workflow` scopes

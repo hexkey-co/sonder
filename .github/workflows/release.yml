@@ -35,3 +35,41 @@ jobs:
           previous=$(git describe --tags --abbrev=0 --match "$theme-v*" HEAD^ 2>/dev/null || true)
           git log --no-merges --format='- %s (%h)' "${previous:+$previous..}HEAD" -- "$theme/" > notes.md
           gh release create "$GITHUB_REF_NAME" dist/* --verify-tag --title "$theme ${GITHUB_REF_NAME#*-v}" --notes-file notes.md
+
+  publish-vscode:
+    name: Publish to the Visual Studio Marketplace
+    needs: release
+    if: startsWith(github.ref_name, 'vscode-v')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      id-token: write # The Marketplace trusts this workflow through OIDC, there is no token to store
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+      - run: npm ci
+        working-directory: vscode
+      - name: Publish the released package
+        working-directory: vscode
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download "$GITHUB_REF_NAME" --pattern '*.vsix' --output sonder.vsix
+          npx vsce publish --oidc --packagePath sonder.vsix
+
+  publish-zed:
+    name: Open a PR in the Zed extension registry
+    needs: release
+    if: startsWith(github.ref_name, 'zed-v')
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Open the PR
+        env:
+          # Personal access token with the "repo" and "workflow" scopes
+          GH_TOKEN: ${{ secrets.COMMITTER_TOKEN }}
+        run: scripts/publish-zed.sh "${GITHUB_REF_NAME#zed-v}" "$GITHUB_SHA"

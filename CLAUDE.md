@@ -20,3 +20,4 @@ The themes are maintained by hand, so a palette change in `vscode/` has to be po
 
 - `scripts/release.sh <theme> <version>`: bump the manifest, commit and tag `<theme>-v<version>`. Pushing the tag runs `.github/workflows/release.yml`
 - `scripts/package.sh <theme> <version>`: build the release files into `dist/`, as the workflow does
+- `DRY_RUN=1 scripts/publish-zed.sh <version> <commit>`: show the change the workflow would propose to Zed's registry
