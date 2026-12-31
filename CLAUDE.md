@@ -15,3 +15,8 @@ Sonder is a dark theme inspired by Jon Blow's Emacs theme and the Witness theme 
 - `docs/`: website; `samples/`: code used for screenshots
 
 The themes are maintained by hand, so a palette change in `vscode/` has to be ported to the others.
+
+## Releasing
+
+- `scripts/release.sh <theme> <version>`: bump the manifest, commit and tag `<theme>-v<version>`. Pushing the tag runs `.github/workflows/release.yml`
+- `scripts/package.sh <theme> <version>`: build the release files into `dist/`, as the workflow does

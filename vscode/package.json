@@ -29,18 +29,13 @@
       }
     ]
   },
-  "dependencies": {
-    "@vscode/vsce": "^3.9.2"
-  },
   "configurationDefaults": {
     "editor.semanticHighlighting.enabled": true
   },
   "scripts": {
-    "package": "vsce package",
-    "login": "vsce login jmg-duarte",
-    "publish": "vsce publish && git push && git push --tags",
-    "patch": "npm version patch -m 'release: %s'",
-    "minor": "npm version minor -m 'release: %s'",
-    "major": "npm version major -m 'release: %s'"
+    "package": "vsce package --no-dependencies --baseContentUrl https://github.com/hexkey-co/sonder/blob/HEAD/vscode --baseImagesUrl https://github.com/hexkey-co/sonder/raw/HEAD/vscode"
+  },
+  "devDependencies": {
+    "@vscode/vsce": "^4.1.1"
   }
 }

@@ -1,0 +1,37 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - "vscode-v*"
+      - "zed-v*"
+      - "zellij-v*"
+      - "ghostty-v*"
+
+permissions: {}
+
+jobs:
+  release:
+    name: GitHub release
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+      - name: Check the tag is on main
+        run: git merge-base --is-ancestor HEAD origin/main
+      - name: Package
+        run: scripts/package.sh "${GITHUB_REF_NAME%%-v*}" "${GITHUB_REF_NAME#*-v}"
+      - name: Create the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          theme=${GITHUB_REF_NAME%%-v*}
+          previous=$(git describe --tags --abbrev=0 --match "$theme-v*" HEAD^ 2>/dev/null || true)
+          git log --no-merges --format='- %s (%h)' "${previous:+$previous..}HEAD" -- "$theme/" > notes.md
+          gh release create "$GITHUB_REF_NAME" dist/* --verify-tag --title "$theme ${GITHUB_REF_NAME#*-v}" --notes-file notes.md
