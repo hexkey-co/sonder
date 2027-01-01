@@ -70,6 +70,6 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Open the PR
         env:
-          # Personal access token with the "repo" and "workflow" scopes
+          # Personal access token with the "public_repo" and "workflow" scopes
           GH_TOKEN: ${{ secrets.COMMITTER_TOKEN }}
         run: scripts/publish-zed.sh "${GITHUB_REF_NAME#zed-v}" "$GITHUB_SHA"
